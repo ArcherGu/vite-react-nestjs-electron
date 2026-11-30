@@ -195,7 +195,7 @@ overrides:
   tar@<=7.5.20: ^8.0.0
   tinypool@<2.1.2: ^2.1.2
   undici@<6.28.0: ^8.12.2
-  undici@>=7.0.0 <7.30.1: ^7.30.1
+  undici@>=7.0.0 <7.30.1: ^8.0.0
   undici@>=8.0.0 <8.12.2: ^8.12.2
   zod@<4.6.6: ^4.6.6
 
@@ -4036,10 +4036,6 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  undici@7.30.2:
-    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
-    engines: {node: '>=20.18.1'}
-
   undici@8.14.0:
     resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
     engines: {node: '>=22.19.0'}
@@ -4527,7 +4523,7 @@ snapshots:
       semver: 7.8.5
       sumchecker: 3.0.1(supports-color@7.2.0)
     optionalDependencies:
-      undici: 7.30.2
+      undici: 8.14.0
     transitivePeerDependencies:
       - supports-color
 
@@ -8199,9 +8195,6 @@ snapshots:
   undici-types@7.18.2: {}
 
   undici-types@8.9.0: {}
-
-  undici@7.30.2:
-    optional: true
 
   undici@8.14.0: {}
 
