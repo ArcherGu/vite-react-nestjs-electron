@@ -27,7 +27,7 @@
     "@lightwing/eslint-config": "^1.0.160",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@typescript/native": "npm:typescript@7.0.2",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vitejs/plugin-react": "^6.3.1",
     "electron": "^45.6.0",
     "electron-builder": "^26.18.0",
